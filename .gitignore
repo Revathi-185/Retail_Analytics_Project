@@ -1,0 +1,14 @@
+# Large raw & intermediate datasets (download raw files from Kaggle per README)
+Dataset/Raw/*.csv
+Dataset/Cleaned/master_dataset.csv
+Dataset/Cleaned/orders_clean.csv
+
+# Python cache & Jupyter checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / Temp files
+Thumbs.db
+.DS_Store
+~$*.xlsx
